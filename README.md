@@ -18,7 +18,7 @@ Mechlo; fabrikalar, atölyeler ve teknik servis firmaları için geliştirilmiş
 - **Backend:** Native PHP 8.2 (Saf PHP - Frameworksüz)
 - **Veritabanı:** Microsoft SQL Server (MSSQL)
 - **Frontend:** HTML5, CSS3, Bootstrap 5, JavaScript
-- **Araçlar:** XAMPP, Git<img width="1909" height="948" alt="Ekran görüntüsü 2026-01-21 001016" src="https://github.com/user-attachments/assets/b3641545-5a53-47b6-b9d2-b87660423fea" />
+- **Araçlar:** XAMPP, Git
 
 
 ## 💻 Kurulum (Nasıl Çalıştırılır?)
@@ -34,3 +34,4 @@ Mechlo; fabrikalar, atölyeler ve teknik servis firmaları için geliştirilmiş
 <img width="1909" height="948" alt="Ekran görüntüsü 2026-01-21 001016" src="https://github.com/user-attachments/assets/bd4b8f7d-e53d-4c80-b4e3-0b3aac58ade2" />
 <img width="1898" height="954" alt="Ekran görüntüsü 2026-01-21 001123" src="https://github.com/user-attachments/assets/48bfcf1e-cb40-4077-b145-fc4cb9b32888" />
 <img width="1897" height="951" alt="image" src="https://github.com/user-attachments/assets/21cbba7d-4bc1-4a17-9654-1aed318bd9be" />
+<img width="1909" height="948" alt="Ekran görüntüsü 2026-01-21 001016" src="https://github.com/user-attachments/assets/b3641545-5a53-47b6-b9d2-b87660423fea" />
