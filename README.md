@@ -1,35 +1,43 @@
 # 🏭 MECHLO - Endüstriyel Makine ve Servis Takip Sistemi
 
-> **Not:** Bu proje, Endüstriyel Bakım ve Onarım süreçlerini dijitalleştirmek amacıyla geliştirilmiş B2B tabanlı bir Web Otomasyonudur.
+🏭 MECHLO - Industrial Machine and Service Tracking System
+Note: This project is a B2B-based Web Automation developed to digitize Industrial Maintenance and Repair processes.
 
-## 🚀 Proje Hakkında
-Mechlo; fabrikalar, atölyeler ve teknik servis firmaları için geliştirilmiştir. Arıza takibi, personel görevlendirmesi, stok yönetimi ve faturalandırma işlemlerini **tek bir ekrandan** ve **zincirleme otomasyonla** yönetmeyi sağlar.
+🚀 About the Project
+Mechlo is developed for factories, workshops, and technical service companies. It allows managing malfunction tracking, personnel assignment, stock management, and invoicing processes from a single screen with chain automation.
 
-## ✨ Öne Çıkan Özellikler
+✨ Key Features
+🛠 Malfunction & Work Order Management: Assigning customer requests to a technician and tracking them.
 
-- **🛠 Arıza & İş Emri Yönetimi:** Müşteriden gelen talebin teknisyene atanması ve takibi.
-- **🔄 Entegre Otomasyon:** Arıza giderildiğinde; stok düşümü, arıza kapanışı ve fatura oluşumu **aynı anda** gerçekleşir.
-- **📦 Hibrit Stok Sistemi:** Depoda olmayan parçalar (Nalbur vb.) anlık olarak faturaya eklenebilir.
-- **📱 Teknisyen Paneli:** Saha personeli için mobil uyumlu arayüz.
-- **💰 Otomatik Faturalandırma:** İşçilik + Parça + Ekstra Giderler otomatik hesaplanır.
+🔄 Integrated Automation: When a malfunction is resolved; stock deduction, fault closure, and invoice generation occur simultaneously.
 
-## 🛠 Kullanılan Teknolojiler
+📦 Hybrid Stock System: Parts not in the warehouse (hardware store purchases, etc.) can be instantly added to the invoice.
 
-- **Backend:** Native PHP 8.2 (Saf PHP - Frameworksüz)
-- **Veritabanı:** Microsoft SQL Server (MSSQL)
-- **Frontend:** HTML5, CSS3, Bootstrap 5, JavaScript
-- **Araçlar:** XAMPP, Git
+📱 Technician Panel: Mobile-friendly interface for field personnel.
 
+💰 Automatic Invoicing: Labor + Parts + Extra Expenses are calculated automatically.
 
-## 💻 Kurulum (Nasıl Çalıştırılır?)
+🛠 Technologies Used
+Backend: Native PHP 8.2 (Pure PHP - No Framework)
 
-1. Bu projeyi indirin (Zip veya `git clone` ile).
-2. `veritabani_kurulum.sql` dosyasını SQL Server'da çalıştırarak tabloları oluşturun.
-3. `includes/db_connect.php` dosyasını açın ve `$serverName` kısmına kendi SQL Server adınızı yazın.
-4. XAMPP (veya IIS) başlatın ve tarayıcıda projeyi açın.
+Database: Microsoft SQL Server (MSSQL)
 
----
-**Geliştirici:** [Emirhan Ayaz]
+Frontend: HTML5, CSS3, Bootstrap 5, JavaScript
+
+Tools: XAMPP, Git
+
+💻 Installation (How to Run?)
+Download this project (via Zip or git clone).
+
+Create the tables by running the veritabani_kurulum.sql file in SQL Server.
+
+Open the includes/db_connect.php file and write your own SQL Server name in the $serverName section.
+
+Start XAMPP (or IIS) and open the project in your browser.
+
+## 🇹🇷 Türkçe Açıklama
+Bu proje, Endüstriyel Bakım ve Onarım süreçlerini dijitalleştirmek amacıyla geliştirilmiş B2B tabanlı bir Web Otomasyonudur.
+
 
 <img width="1909" height="948" alt="Ekran görüntüsü 2026-01-21 001016" src="https://github.com/user-attachments/assets/bd4b8f7d-e53d-4c80-b4e3-0b3aac58ade2" />
 <img width="1898" height="954" alt="Ekran görüntüsü 2026-01-21 001123" src="https://github.com/user-attachments/assets/48bfcf1e-cb40-4077-b145-fc4cb9b32888" />
